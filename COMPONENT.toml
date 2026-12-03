@@ -1,0 +1,12 @@
+[component]
+name = "sigmaos-system-service-3"
+kind = "component"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+id = "sigmaos-system-service-3"
+description = "SigmaOS sigmaos-system-service-3 component"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
