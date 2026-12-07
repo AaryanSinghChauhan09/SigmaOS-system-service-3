@@ -10,3 +10,9 @@ description = "SigmaOS sigmaos-system-service-3 component"
 category = "sigmaos"
 branch = "main"
 docs = "github-wiki"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-system-service"
+date = "2026-12-07"
+note = "Generated scaffold stub; working implementation already exists in SigmaOS-system-service. Repo archived (reversible via unarchive)."
