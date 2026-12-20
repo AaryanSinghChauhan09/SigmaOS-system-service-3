@@ -1,6 +1,6 @@
 # SigmaOS-system-service-3
 
-SigmaOS sigmaos-system-service-3 component
+System service 3 component for SigmaOS.
 
 ## Overview
 
