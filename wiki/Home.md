@@ -4,7 +4,7 @@ System service 3 component for SigmaOS.
 
 ## Overview
 
-`SigmaOS-system-service-3` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-system-service-3` — service journal/log access. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
