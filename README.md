@@ -6,6 +6,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~456 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-system-service`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-system-service. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
