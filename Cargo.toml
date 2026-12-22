@@ -3,7 +3,7 @@ name = "SigmaOS-system-service-3"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS system-service-3 component"
+description = "service journal/log access"
 
 [lib]
 name = "system_service_3"
