@@ -1,6 +1,6 @@
 # SigmaOS-system-service-3
 
-- **Description:** System service 3 component for SigmaOS
+- **Description:** service journal/log access
 - **Kind:** component
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~456 non-empty LOC
