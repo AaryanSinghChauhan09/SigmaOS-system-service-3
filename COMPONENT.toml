@@ -2,6 +2,7 @@
 name = "SigmaOS-system-service-3"
 kind = "component"
 version = "0.1.0"
+language = "rust"
 license = "GPL-3.0-or-later"
 id = "sigmaos-system-service-3"
 description = "service journal/log access"
