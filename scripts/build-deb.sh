@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-system-service-3"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_system_service_3" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-system-service-3" \
         "${STAGE}/usr/bin/sigmaos-system-service-3"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-system-service-3/copyright"
