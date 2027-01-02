@@ -9,6 +9,7 @@
 //!
 //! Env: SIGMAOS_JOURNALCTL (default "journalctl").
 
+#![forbid(unsafe_code)]
 use std::collections::BTreeMap;
 use std::process::Command;
 

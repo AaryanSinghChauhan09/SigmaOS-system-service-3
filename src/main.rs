@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! sigmaos-system-service-3 — service journal query tool.
 
